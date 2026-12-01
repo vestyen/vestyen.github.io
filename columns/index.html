@@ -3,9 +3,12 @@
 <head>
 <meta charset="utf-8">
 <!-- このページは外部と通信できない設定です。外部のプログラム・画像・フォントも読み込みません。 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; frame-src 'none'; object-src 'none'; worker-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; frame-src 'none'; object-src 'none'; worker-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>列の名前だけを取り出すページ｜VestYen</title>
 <style>
 :root{
@@ -19,6 +22,7 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.8;line-break:strict;overflow-wrap:anywhere}
 html[lang="en"] body{line-height:1.65}
+html[lang="ja"] body{word-break:auto-phrase}
 a{color:var(--form-deep);text-underline-offset:.2em}
 :focus-visible{outline:3px solid #1558b0;outline-offset:3px}
 .wrap{max-width:60rem;margin:0 auto;padding:0 1.5rem}
