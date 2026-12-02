@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vestyen.github.io/sitemap.xml
