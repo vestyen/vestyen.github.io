@@ -60,16 +60,49 @@ img{max-width:100%;height:auto;display:block}
 .btn.line:hover{background:var(--head)}
 
 /* 冒頭 */
-.hero{background:#fff;padding:72px 0 64px}
-.hero .inner{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
-h1{font-size:clamp(1.5rem,5.4vw,2.1rem);line-height:1.3;font-weight:700;color:var(--navy);margin:0 0 1.5rem;letter-spacing:-.005em;font-feature-settings:"palt";text-wrap:balance}
-.hero .status{margin:-.7rem 0 1.3rem;font-size:.92rem;font-weight:700;color:var(--cta)}
-.hero .lead{margin:0 0 2.1rem;color:#3d4753;max-width:35em;line-height:1.7;text-wrap:pretty}
-.hero .sublink{display:inline-block;margin-left:1.4rem;font-size:.95rem}
-.hero .note{margin-top:1.6rem;max-width:38em;line-height:1.75}
-.note{font-size:.85rem;color:var(--sub);margin:.9rem 0 0}
-.fig{margin:0}
-.fig-title{font-weight:700;font-size:.9rem;color:var(--navy);margin:0 0 .5rem}
+.hero{background:var(--band);padding:76px 0 84px;text-align:center}
+.hero .status{margin:0;font-size:.9rem;font-weight:700;color:var(--cta-d);display:inline-flex;align-items:center;gap:.55rem}
+.hero .status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cta)}
+h1{font-size:clamp(1.6rem,5.6vw,2.6rem);line-height:1.2;font-weight:700;color:var(--navy);margin:1rem 0 0;letter-spacing:-.005em;font-feature-settings:"palt";text-wrap:balance}
+.hero .lead{margin:1.4rem auto 0;color:#3d4753;max-width:34em;line-height:1.7;text-wrap:pretty}
+.points{margin:1.9rem auto 0;max-width:960px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr) minmax(0,1.1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);text-align:left}
+.points > div{padding:.85rem 1.3rem 1rem}
+.points > div + div{border-left:1px solid var(--rule)}
+.points dt{font-size:.78rem;color:var(--sub)}
+.points dd{margin:.15rem 0 0;font-size:.95rem;font-weight:700;color:var(--navy);line-height:1.6}
+.btns{margin-top:2rem;display:flex;justify-content:center;gap:.9rem;flex-wrap:wrap}
+.btn.line{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}
+.btn.line:hover{background:var(--head)}
+.hero .note{margin:1rem auto 0;max-width:38em}
+.board{margin-top:4rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr) minmax(0,1fr);text-align:left;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 30px 60px -32px rgba(27,47,82,.3),0 1px 2px rgba(27,47,82,.05);font-size:.85rem;line-height:1.5;font-variant-numeric:tabular-nums}
+.col{padding:1.6rem 1.8rem 1.8rem;position:relative}
+.col + .col{border-left:1px solid var(--line)}
+.col.core{background:var(--navy);color:#fff;border-left-color:var(--navy)}
+.col.core + .col{border-left-color:var(--navy)}
+.col:first-child{border-radius:7px 0 0 7px}
+.col:last-child{border-radius:0 7px 7px 0}
+.col + .col::before{content:"";position:absolute;left:-14px;top:1.8rem;width:27px;height:27px;border-radius:50%;z-index:1;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 27'%3E%3Cpath d='M8 13.5h10.5M14.5 9.5l4 4-4 4' fill='none' stroke='%231b2f52' stroke-width='1.7'/%3E%3C/svg%3E");box-shadow:0 0 0 1px var(--line),0 2px 6px rgba(27,47,82,.14)}
+.col:nth-child(2) .col-h,.col:nth-child(3) .col-h{padding-left:.7rem}
+.col-h{margin:0 0 1.2rem}
+.col-h b{display:block;font-size:.95rem;color:var(--navy)}
+.col.core .col-h b{color:#fff}
+.col-h small{display:block;font-size:.75rem;color:var(--sub);margin-top:.1rem}
+.col.core .col-h small{color:#b9c6dc}
+.col table{width:100%;border-collapse:collapse}
+.col th{font-weight:400;font-size:.72rem;color:var(--sub);text-align:left;padding:0 .5rem .45rem 0;border-bottom:1px solid var(--line);white-space:nowrap}
+.col td{padding:.62rem .5rem .62rem 0;border-bottom:1px solid #eceff3;white-space:nowrap}
+.col .r{text-align:right;padding-right:0}
+.col tfoot td{border-top:1px solid var(--navy);border-bottom:0;font-weight:700;color:var(--cta-d);font-size:.92rem}
+.col-foot{margin:.9rem 0 0;font-size:.75rem;color:var(--sub);line-height:1.6}
+.core dl{margin:0}
+.core .item{padding:.7rem 0 .75rem;border-top:1px solid rgba(255,255,255,.2)}
+.core .item:last-child{padding-bottom:0}
+.core dt{font-size:.75rem;color:#b9c6dc}
+.core dd{margin:.1rem 0 0}
+.core dd b{display:block;font-size:1.2rem}
+.core dd b.g{color:#7fe0b4}
+.core dd span{display:block;color:#d3dbe8;font-size:.75rem;margin-top:.1rem}
+.board-note{margin:1rem .2rem 0;font-size:.78rem;color:var(--sub);text-align:right}
 .fig-scroll{overflow-x:auto}
 .calc{width:100%;border-collapse:collapse;background:#fff;font-size:.875rem;font-variant-numeric:tabular-nums;border-top:3px solid var(--navy);border-bottom:1px solid var(--navy)}
 .calc th,.calc td{padding:.65rem .55rem;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
@@ -80,9 +113,10 @@ h1{font-size:clamp(1.5rem,5.4vw,2.1rem);line-height:1.3;font-weight:700;color:va
 .calc tfoot td{border-top:2px solid var(--navy);border-bottom:0;font-weight:700;font-size:1rem}
 .calc tfoot td:last-child,.calc td.sum{color:var(--cta-d)}
 .calc td.sum{font-weight:700}
+.note{font-size:.85rem;color:var(--sub);margin:.9rem 0 0}
 
 /* 証券会社の帯 */
-.brokers{background:var(--band)}
+.brokers{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .brokers .inner{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.6rem;padding-top:18px;padding-bottom:18px}
 .brokers b{font-size:.85rem;color:var(--sub)}
 .brokers ul{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;margin:0;padding:0;font-weight:700;color:var(--navy)}
@@ -151,22 +185,36 @@ details[open] summary::after{content:"－"}
 .copy{grid-column:1 / -1;border-top:1px solid #3a4d70;padding-top:18px;font-size:.8rem;color:#b5bfd0}
 
 @media (max-width:1000px){
-  .hero .inner{grid-template-columns:minmax(0,1fr);gap:40px}
-  .hero .fig{max-width:34rem}
+  .board{grid-template-columns:minmax(0,1fr)}
+  .col{padding:1.5rem 1.3rem 1.6rem}
+  .col + .col{border-left:0;border-top:1px solid var(--line)}
+  .col.core,.col.core + .col{border-top-color:var(--navy)}
+  .col:first-child{border-radius:7px 7px 0 0}
+  .col:last-child{border-radius:0 0 7px 7px}
+  .col + .col::before{left:50%;top:-14px;margin-left:-14px;transform:rotate(90deg)}
+  .col:nth-child(2) .col-h,.col:nth-child(3) .col-h{padding-left:0;padding-top:.4rem}
+  .board{max-width:34rem;margin-left:auto;margin-right:auto}
 }
 @media (max-width:860px){
   .gnav{display:none}
   .lang{margin-left:auto}
-  .hero{padding:44px 0 44px}
-  .hero .inner{grid-template-columns:minmax(0,1fr);gap:40px}
+  .hero{padding:44px 0 52px}
+  .hero .lead{text-align:left}
+  .points{grid-template-columns:minmax(0,1fr)}
+  .points > div{padding:.7rem .1rem .75rem;display:grid;grid-template-columns:6.8em minmax(0,1fr);gap:.6rem;align-items:baseline}
+  .points > div + div{border-left:0;border-top:1px solid var(--line)}
+  .points dd{margin:0}
+  .board{margin-top:2.6rem}
+  .board-note{text-align:left}
   .sec{padding:44px 0}
   .spec > div{grid-template-columns:minmax(0,1fr);gap:.7rem;padding:1.7rem 0}
   .foot .inner{grid-template-columns:minmax(0,1fr);gap:24px}
 }
 @media (max-width:640px){
   h2{font-size:1.3rem}
+  .btns{flex-direction:column}
   .hero .btn{display:block}
-  .hero .sublink{display:block;margin:1.1rem 0 0}
+  .hero .note{text-align:left}
   .calc{font-size:.75rem}
   .calc thead th{font-size:.7rem;white-space:normal;line-height:1.3}
   .calc th,.calc td{padding:.5rem .28rem}
@@ -209,25 +257,29 @@ details[open] summary::after{content:"－"}
 <main id="top">
   <section class="hero">
     <div class="inner">
-      <div>
-        <h1>RSU and ESPP calculator for Japanese tax returns</h1>
-        <p class="status"><span class="nw">In development.</span> <span class="nw">Planned for February 2027.</span></p>
-        <p class="lead">It reads the transaction history from your overseas broker and works out, in yen, the amount taxed as salary and the gain or loss on shares you sold. For people in Japan who file their own return for stock compensation from a foreign employer.</p>
-        <a class="btn" href="#register">Join the waitlist (free)</a>
-        <a class="sublink" href="#test">About helping to test</a>
-        <p class="note">* It will not open until a licensed tax accountant (zeirishi) has checked the calculation method.</p>
-      </div>
-      <figure class="fig">
-        <figcaption class="fig-title">Salary income from RSU vests, 2026</figcaption>
-        <div class="fig-scroll">
-          <table class="calc">
-            <thead><tr><th>Vest date</th><th>Shares</th><th>Price</th><th>TTM</th><th>Amount in yen</th></tr></thead>
-            <tbody><tr><td>16 Feb 2026</td><td>40</td><td>$171.20</td><td>153.25</td><td>¥1,049,456</td></tr><tr><td>15 May 2026</td><td>40</td><td>$182.50</td><td>149.82</td><td>¥1,093,686</td></tr><tr><td>17 Aug 2026</td><td>40</td><td>$176.00</td><td>147.50</td><td>¥1,038,400</td></tr></tbody>
-            <tfoot><tr><td colspan="4">Total</td><td>¥3,181,542</td></tr></tfoot>
-          </table>
+      <p class="status"><span class="nw">In development.</span> <span class="nw">Planned for February 2027.</span></p>
+      <h1>RSU and ESPP calculator for Japanese tax returns</h1>
+      <p class="lead">It reads the transaction history from your overseas broker and works out, in yen, the amount taxed as salary and the gain or loss on shares you sold. For people in Japan who file their own return for stock compensation from a foreign employer.</p>
+      <dl class="points"><div><dt>Covers</dt><dd>RSUs and ESPP shares</dd></div><div><dt>Yen conversion</dt><dd>TTM rate on the transaction date</dd></div><div><dt>Checking</dt><dd>The formula shown for each transaction</dd></div></dl>
+      <div class="btns"><a class="btn" href="#register">Join the waitlist (free)</a><a class="btn line" href="#example">See an example</a></div>
+      <p class="note">* It will not open until a licensed tax accountant (zeirishi) has checked the calculation method.</p>
+      <div class="board" id="example">
+        <div class="col">
+          <p class="col-h"><b>Broker transaction history</b><small>The file you download</small></p>
+          <table><thead><tr><th>Vest date</th><th class=r>Shares</th><th class=r>Price</th></tr></thead><tbody><tr><td>16 Feb 2026</td><td class="r">40</td><td class="r">$171.20</td></tr><tr><td>15 May 2026</td><td class="r">40</td><td class="r">$182.50</td></tr><tr><td>17 Aug 2026</td><td class="r">40</td><td class="r">$176.00</td></tr></tbody></table>
+          <p class="col-foot">An example with three RSU vests</p>
         </div>
-        <p class="note">* An example of the output. <span class="nw">All figures are made up.</span></p>
-      </figure>
+        <div class="col core">
+          <p class="col-h"><b>VestYen</b><small>Converts to yen and adds up</small></p>
+          <dl><div class="item"><dt>First vest in yen</dt><dd><b>¥1,049,456</b><span>40 shares × $171.20 × ¥153.25</span></dd></div><div class="item"><dt>Exchange rate</dt><dd><b>¥153.25</b><span>TTM on the vest date</span></dd></div><div class="item"><dt>Salary income (3 vests)</dt><dd><b class=g>¥3,181,542</b><span>Vests 1 to 3 added together</span></dd></div></dl>
+        </div>
+        <div class="col">
+          <p class="col-h"><b>Figures for your return</b><small>Shown with the formula</small></p>
+          <table><thead><tr><th>Vest date</th><th class=r>Yen</th></tr></thead><tbody><tr><td>16 Feb 2026</td><td class="r">¥1,049,456</td></tr><tr><td>15 May 2026</td><td class="r">¥1,093,686</td></tr><tr><td>17 Aug 2026</td><td class="r">¥1,038,400</td></tr></tbody><tfoot><tr><td>Total</td><td class="r">¥3,181,542</td></tr></tfoot></table>
+          <p class="col-foot">The amount you report as salary income.</p>
+        </div>
+      </div>
+      <p class="board-note"><span class="nw">All figures are made up.</span></p>
     </div>
   </section>
 
